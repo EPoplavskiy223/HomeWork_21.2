@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контакты</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+<div class="row min-vh-100 ">
+    <div class="col-2 bg-dark text-white d-flex flex-column position-fixed vh-100">
+        <h1 class="fs-2 pt-4 ps-2"><i class="bi bi-list"></i> Меню</h1>
+        <hr class="border border-secondary border-1 opacity-50 my-4">
+        <a href="index.html" class="text-decoration-none text-white">
+            <div class="fs-4 mb-3 py-2 ps-3 rounded">
+                <i class="bi bi-house"></i> Главная
+            </div></a>
+
+        <a href="category.html" class="text-decoration-none text-white">
+            <div class="fs-4 mb-3 py-2 ps-3 rounded">
+                <i class="bi bi-grid"></i> Категории
+            </div></a>
+
+        <a href="orders.html" class="text-decoration-none text-white">
+            <div class="fs-4 mb-3 py-2 ps-3 rounded">
+                <i class="bi bi-cart"></i> Заказы
+            </div></a>
+
+        <a href="contacts.html" class="text-decoration-none text-white">
+            <div class="fs-4 mb-3 py-2 ps-3 active bg-primary text-white rounded">
+                <i class="bi bi-telephone"></i> Контакты
+            </div></a>
+
+        <div class="dropdown mt-auto text-center">
+            <hr class="border border-secondary border-1 opacity-50 my-4">
+            <button  class="btn btn-secondary dropdown-toggle w-100 py-2" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-person-circle"></i> Пользователь
+            </button>
+            <ul class="dropdown-menu w-100">
+                <li><a class="dropdown-item" href="#"><i class="bi bi-person"></i> Профиль</a></li>
+                <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right"></i> Выход</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="col-10 offset-2 pt-4">
+        <div class="text-center">
+            <h1 class="display-2 mb-3 ">Контакты</h1>
+            <div class="row mt-5">
+                <div class="row mt-5">
+                    <div class="col-1"></div>
+                    <div class="col-4">
+                        <div class="p-4 border rounded shadow-sm me-4">
+                            <h4 class="mb-4 text-start">Обратная связь</h4>
+                            <form>
+                                <div class="mb-3 text-start">
+                                    <label class="form-label">Имя</label>
+                                    <input type="text" class="form-control" placeholder="Ваше имя">
+                                </div>
+                                <div class="mb-3 text-start">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" placeholder="email@example.com">
+                                </div>
+                                <div class="mb-3 text-start">
+                                    <label class="form-label">Сообщение</label>
+                                    <textarea class="form-control" rows="3" placeholder="Ваше сообщение"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100">Отправить</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-1">
+                    </div>
+                    <div class="col-4">
+                        <div class="ps-4">
+                            <h4 class="mb-4 text-start">О нашем магазине</h4>
+                            <div class="text-start">
+                                <p class="mb-4">Мы являемся ведущим поставщиком электронных компонентов и компьютерных комплектующих. Наша компания работает на рынке с 2010 года, предлагая только качественную продукцию от проверенных производителей.</p>
+                                <p class="mb-4">В нашем ассортименте вы найдете оперативную память DDR4 и DDR5, процессоры, материнские платы, видеокарты и другие комплектующие для сборки производительных компьютеров.</p>
+                                <p class="mb-4">Мы гарантируем быструю доставку по всей России, официальную гарантию на все товары и профессиональную техническую поддержку.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="static/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
